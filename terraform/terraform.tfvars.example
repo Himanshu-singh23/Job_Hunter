@@ -1,0 +1,7 @@
+aws_region        = "ap-south-1"
+project_name      = "careerconnect"
+instance_type     = "c7i.large"
+ssh_allowed_cidr  = "0.0.0.0/0"
+django_secret_key       = "ek&744%*htc%-6k-hegnlxw*b1wyy&s2l!8$b6q$l5&mc!6p"
+monitoring_allowed_cidr = "0.0.0.0/0"
+grafana_admin_password  = "replace-with-strong-grafana-password"
